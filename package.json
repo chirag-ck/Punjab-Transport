@@ -1,0 +1,30 @@
+{
+  "name": "smart-transport-tracker",
+  "version": "1.0.0",
+  "description": "Real-Time Public Transport Tracking for Small Cities - SIH25013",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd server && npm start",
+    "client": "cd client && npm start",
+    "install-all": "npm install && cd server && npm install && cd ../client && npm install",
+    "build": "cd client && npm run build",
+    "dev": "concurrently \"npm run server:dev\" \"npm run client:dev\"",
+    "server:dev": "cd server && npm run dev",
+    "client:dev": "cd client && npm start",
+    "verify": "node verify-setup.js",
+    "seed": "cd server && npm run seed"
+  },
+  "keywords": [
+    "transport",
+    "tracking",
+    "real-time",
+    "hackathon",
+    "sih25013"
+  ],
+  "author": "Smart India Hackathon Team",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}

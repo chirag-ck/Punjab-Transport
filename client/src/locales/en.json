@@ -1,0 +1,183 @@
+{
+  "common": {
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success",
+    "cancel": "Cancel",
+    "save": "Save",
+    "edit": "Edit",
+    "delete": "Delete",
+    "refresh": "Refresh",
+    "search": "Search",
+    "filter": "Filter",
+    "close": "Close",
+    "back": "Back",
+    "next": "Next",
+    "previous": "Previous",
+    "submit": "Submit",
+    "login": "Login",
+    "logout": "Logout",
+    "register": "Register"
+  },
+  "navigation": {
+    "home": "Home",
+    "trackBus": "Track Bus",
+    "adminDashboard": "Admin Dashboard",
+    "adminLogin": "Admin Login",
+    "userLogin": "User Login"
+  },
+  "home": {
+    "title": "Smart Transport Tracker",
+    "subtitle": "Real-time public transport tracking for Punjab",
+    "description": "Track buses, get ETAs, and manage your commute efficiently across Punjab state",
+    "trackBusNow": "Track Bus Now",
+    "adminLogin": "Admin Login",
+    "features": {
+      "title": "Powerful Features",
+      "subtitle": "Everything you need to track and manage public transport efficiently",
+      "realtime": {
+        "title": "Real-time Tracking",
+        "description": "Track buses in real-time with live location updates and accurate ETAs"
+      },
+      "etas": {
+        "title": "Accurate ETAs",
+        "description": "Get precise arrival times based on current traffic and bus speed"
+      },
+      "passengers": {
+        "title": "Passenger Info",
+        "description": "See current passenger count and capacity for better planning"
+      },
+      "analytics": {
+        "title": "Analytics Dashboard",
+        "description": "Comprehensive fleet management and performance analytics"
+      },
+      "mobile": {
+        "title": "Mobile Optimized",
+        "description": "Fully responsive design optimized for mobile devices"
+      },
+      "offline": {
+        "title": "Offline Support",
+        "description": "Works even with poor internet connectivity and GPS issues"
+      }
+    },
+    "routes": {
+      "title": "Available Routes",
+      "subtitle": "Track buses on these popular routes across Punjab",
+      "viewAll": "View All Routes"
+    },
+    "benefits": {
+      "title": "Why Choose Smart Transport?",
+      "subtitle": "Built specifically for Punjab with reliability and ease of use in mind",
+      "reliable": {
+        "title": "Reliable & Secure",
+        "description": "Built with enterprise-grade security and reliability features"
+      },
+      "integration": {
+        "title": "Easy Integration",
+        "description": "Simple API integration for existing transport management systems"
+      },
+      "scalable": {
+        "title": "Scalable Solution",
+        "description": "Designed to scale from small cities to large metropolitan areas"
+      }
+    },
+    "cta": {
+      "title": "Ready to Get Started?",
+      "subtitle": "Start tracking your buses today and provide better service to your commuters"
+    }
+  },
+  "tracking": {
+    "title": "Track Your Bus",
+    "selectRoute": "Select Route",
+    "searchBuses": "Search buses...",
+    "filters": "Filters",
+    "showOnlineOnly": "Show only online buses",
+    "nearestStop": "Nearest Stop",
+    "away": "away",
+    "buses": "Buses",
+    "noBusesFound": "No buses found",
+    "driver": "Driver",
+    "speed": "Speed",
+    "passengers": "Passengers",
+    "status": "Status",
+    "updated": "Updated",
+    "locationOutdated": "Location may be outdated",
+    "mapNotAvailable": "Map Not Available",
+    "mapNotConfigured": "Map not configured. Please add your API key to the .env file.",
+    "useListView": "You can still track buses using the list view on the left."
+  },
+  "admin": {
+    "login": {
+      "title": "Admin Login",
+      "subtitle": "Sign in to access the transport management dashboard",
+      "username": "Username or Email",
+      "password": "Password",
+      "signIn": "Sign in",
+      "signingIn": "Signing in...",
+      "demoCredentials": "Demo Credentials",
+      "testAccounts": "Test Accounts:",
+      "admin": "Admin: admin / admin123",
+      "operator": "Operator: operator1 / operator123"
+    },
+    "dashboard": {
+      "title": "Dashboard",
+      "welcome": "Welcome back",
+      "connected": "Connected",
+      "disconnected": "Disconnected",
+      "totalRoutes": "Total Routes",
+      "activeBuses": "Active Buses",
+      "online": "online",
+      "totalPassengers": "Total Passengers",
+      "avg": "Avg",
+      "avgSpeed": "Avg Speed",
+      "alerts": "Alerts",
+      "noAlerts": "No alerts at the moment",
+      "moreAlerts": "more alerts",
+      "routeUtilization": "Route Utilization",
+      "noRouteData": "No route data available",
+      "busesOnline": "buses online",
+      "utilization": "utilization",
+      "busStatus": "Bus Status",
+      "lastUpdated": "Last updated"
+    }
+  },
+  "routes": {
+    "route": "Route",
+    "distance": "Distance",
+    "duration": "Duration",
+    "frequency": "Frequency",
+    "buses/hour": "buses/hour",
+    "operatingHours": "Operating Hours",
+    "stops": "Stops",
+    "trackRoute": "Track Route",
+    "routeInformation": "Route Information",
+    "stopsList": "Stops",
+    "activeBuses": "Active Buses",
+    "noBusesOnRoute": "No buses currently on this route",
+    "nextStop": "Next stop",
+    "eta": "ETA"
+  },
+  "buses": {
+    "bus": "Bus",
+    "driver": "Driver",
+    "phone": "Phone",
+    "passengers": "Passengers",
+    "capacity": "capacity",
+    "speed": "Speed",
+    "status": "Status",
+    "lastUpdate": "Last Update",
+    "online": "Online",
+    "offline": "Offline",
+    "active": "Active",
+    "inactive": "Inactive",
+    "maintenance": "Maintenance"
+  },
+  "errors": {
+    "generic": "Something went wrong!",
+    "network": "Network error. Please check your connection.",
+    "unauthorized": "Unauthorized access",
+    "notFound": "Resource not found",
+    "validation": "Please check your input",
+    "serverError": "Server error. Please try again later"
+  }
+}
